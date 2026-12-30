@@ -1,0 +1,10 @@
+erdos-423-hofstadter-growth
+Copyright 2026 Nicolas Fernando Martini
+
+This repository includes definitions and initial monotonicity lemmas in
+Hofstadter/Core.lean derived from Google DeepMind's Formal Conjectures:
+  https://github.com/google-deepmind/formal-conjectures
+  FormalConjectures/ErdosProblems/423.lean
+  commit 396d968fe715ffe591a5a9f56aee64d9e98fbf2f
+Copyright 2026 The Formal Conjectures Authors.
+Licensed under the Apache License, Version 2.0.

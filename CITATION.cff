@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Unconditional Lean 4 Formalization of O(n^(7/5)) Growth, 49/144 Gap Bounds, and Periodic Tail Escape for Erdős Problem #423"
+type: software
+version: "0.1.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+repository-code: "https://github.com/rolottr/erdos-423-hofstadter-growth"
+authors:
+  - given-names: "Nicolas Fernando"
+    family-names: "Martini"
+    email: "nmartini.dev@gmail.com"
+    alias: "rolottr"
+abstract: >-
+  Self-contained, kernel-verified Lean 4 (v4.34.1, Mathlib v4.34.1) partial results
+  for Erdős Problem #423 on Hofstadter's consecutive-sum sequence (OEIS A005243),
+  matching the one-based predicate IsHofstadterSeq in google-deepmind/formal-conjectures
+  commit 396d968fe715ffe591a5a9f56aee64d9e98fbf2f. Proves non-vacuity (Erdos423.nonvacuous),
+  consecutive-sum closure (IsHofstadterSeq.occurs), an unconditional polynomial growth bound
+  a(n) = O(n^(7/5)) with 7/5 < sqrt(2) and no external growth or convex-moment hypotheses
+  (adapting the two-block / short-move counting method of Chang, Davis & Codex, and Koch),
+  gap bounds (a(n+1) - a(n))^144 <= K * a(n)^49 (IsHofstadterSeq.forward and
+  IsHofstadterSeq.gaps), an infinite family of periodic consecutive-sum-closed sequences
+  with linear excess (Hofstadter.dyadicCounterexample), and an unconditional obstruction
+  ruling out eventual agreement with the 4 mod 8 periodic deletion under eventual
+  representability alone (Erdos423.Escape.no_tail and greedy_no_tail). Stronger manuscript
+  exponents exist in prior work by Chang, Davis & Codex, and Koch; this is a formalized
+  Lean 4 partial result with no priority claim, and Erdős Problem #423 (a(n) = n + o(n))
+  remains open.
+keywords:
+  - Erdős problems
+  - Erdős #423
+  - Hofstadter sequence
+  - OEIS A005243
+  - Lean 4
+  - additive combinatorics
+  - number theory
